@@ -1,28 +1,28 @@
 {
   "schema": 1,
   "channel": "d1s-installer-test",
-  "version": "0.8.0-beta11",
-  "releasedAt": "2026-06-27T20:25:07.077Z",
+  "version": "0.8.0-beta12",
+  "releasedAt": "2026-12-29T23:06:26.949Z",
   "releaseUrl": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test",
   "notesUrl": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test",
   "assets": {
     "sender": {
       "bundle": {
-        "name": "gusender-v0.8.0-beta11-cf2996c.js.gz",
-        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/gusender-v0.8.0-beta11-cf2996c.js.gz",
-        "sha256": "556322dbf5e90520af744afa119b1cf2f3c302313ea4e42eb9f720c3bc7bd30b",
-        "size": 656081,
+        "name": "gusender-v0.8.0-beta12-08ddb9e.js.gz",
+        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/gusender-v0.8.0-beta12-08ddb9e.js.gz",
+        "sha256": "ad5347ef75978c406c9f58c6a61ed9eba6f10b76863e5ad8ac46f10262c14a96",
+        "size": 753993,
         "target": {
           "endpoint": "/sdfiles",
           "path": "/",
-          "filename": "gusender-v0.8.0-beta11-cf2996c.js.gz"
+          "filename": "gusender-v0.8.0-beta12-08ddb9e.js.gz"
         }
       },
       "esp3dLoader": {
-        "name": "esp3d-index-v0.8.0-beta11-cf2996c.html",
-        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/esp3d-index-v0.8.0-beta11-cf2996c.html",
-        "sha256": "331fceba24641f25c1ec66e1d7d7b131aa7f40a858abaa28a955a3a5ad9b0c91",
-        "size": 8430,
+        "name": "esp3d-index-v0.8.0-beta12-08ddb9e.html",
+        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/esp3d-index-v0.8.0-beta12-08ddb9e.html",
+        "sha256": "a32b3569774661f17511ae1e02fc0f310a329f492a22afceda074906763896c4",
+        "size": 8699,
         "target": {
           "endpoint": "/files",
           "path": "/",
@@ -30,10 +30,10 @@
         }
       },
       "flexihalLoader": {
-        "name": "grblhal-index-v0.8.0-beta11-cf2996c.html.gz",
-        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/grblhal-index-v0.8.0-beta11-cf2996c.html.gz",
-        "sha256": "54eba9b4cea78beb0e65c2a30ee038fd473a1a50cf5d562a23643e8ecb160c90",
-        "size": 3150,
+        "name": "grblhal-index-v0.8.0-beta12-08ddb9e.html.gz",
+        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/grblhal-index-v0.8.0-beta12-08ddb9e.html.gz",
+        "sha256": "d51c793b5daaeb83f53f507e60b254da06d103a1368dd4e88ef0efaf75b00917",
+        "size": 3172,
         "target": {
           "endpoint": "/sdfiles",
           "path": "/www",
@@ -43,36 +43,36 @@
     },
     "downloads": {
       "grblhalZip": {
-        "name": "grblhal-generic-0.8.0-beta11-cf2996c.zip",
-        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/grblhal-generic-0.8.0-beta11-cf2996c.zip",
-        "sha256": "99e8540b98728ab2903edc945138e546a9202273a9771e890db7c049c7714b2e",
-        "size": 660894
+        "name": "grblhal-generic-0.8.0-beta12-08ddb9e.zip",
+        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/grblhal-generic-0.8.0-beta12-08ddb9e.zip",
+        "sha256": "25ebc37e667f01fe9abd72cb2827255c1ca3cc6477ce62eaf3b201a5280ac2c7",
+        "size": 758842
       },
       "esp3dZip": {
-        "name": "esp3d-d1s-0.8.0-beta11-cf2996c.zip",
-        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/esp3d-d1s-0.8.0-beta11-cf2996c.zip",
-        "sha256": "65bedcbbecc03ef94dec60422423935e2569b332bb4e3d06b0c60899402dec54",
-        "size": 661069
+        "name": "esp3d-d1s-0.8.0-beta12-08ddb9e.zip",
+        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/esp3d-d1s-0.8.0-beta12-08ddb9e.zip",
+        "sha256": "a80f2b7f39ed3e2dece003a858f83eaddb0798ddd74f43412f9ace2d302d5a67",
+        "size": 759093
       }
     },
     "d1s": {
       "esp3dFirmware": {
-        "name": "esp3d-d1s-fw-3.1.1-d15-20260627.bin",
-        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/esp3d-d1s-fw-3.1.1-d15-20260627.bin",
-        "sha256": "0d78a5a8dcca905de57c9485ca2ee6c7fceae1f233190ae3e362708b8eed4750",
-        "size": 1428352
+        "name": "esp3d-d1s-fw-3.1.1-d17-20261229.bin",
+        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/esp3d-d1s-fw-3.1.1-d17-20261229.bin",
+        "sha256": "b7c0430eaea6e8037d174dfe658faf3bddf4ea7f106d2fb4802194a04400a65d",
+        "size": 1428576
       },
       "grblhalFirmware": {
-        "name": "grblhal-himill-d1s-plugin-v0.14-20260627.bin",
-        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/grblhal-himill-d1s-plugin-v0.14-20260627.bin",
-        "sha256": "f1eb08b157f8ee73d8dbd0f20987327fa9038c1b4e5384093928a9770dd5c713",
-        "size": 222284
+        "name": "grblhal-himill-d1s-plugin-v0.19-20261226.bin",
+        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/grblhal-himill-d1s-plugin-v0.19-20261226.bin",
+        "sha256": "5d2528b3a13a7ab2c6ebe25304fe6d81a83969047665750e0c13536cb8ca4961",
+        "size": 221520
       },
       "defaults": {
-        "name": "d1s-default-settings.json",
-        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/d1s-default-settings.json",
-        "sha256": "2f02dc76cc80d868b2b9aa91a7b45b303642a477a889016880dc66b8a261e5d1",
-        "size": 2358
+        "name": "d1s-default-settings-20261229.json",
+        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/d1s-default-settings-20261229.json",
+        "sha256": "630f34741b1178fd5b381ea4546014dc5aff6d83e0f5337f9e4d20da08eb7439",
+        "size": 2546
       },
       "expected": {
         "grblhal": {
@@ -80,15 +80,15 @@
             "HIMILL_D1S"
           ],
           "pluginName": "HIMILL_D1S",
-          "pluginMinVersion": "0.14"
+          "pluginMinVersion": "0.19"
         },
         "esp3d": {
           "hostnameContains": "HiMill-D1",
-          "fwVersion": "3.1.1-d15",
+          "fwVersion": "3.1.1-d17",
           "webUpdate": "Enabled"
         },
         "settings": {
-          "profile": "d1s-defaults-probe-protect-20260616",
+          "profile": "d1s-defaults-jerk-20261229",
           "coordinates": {
             "G59.3": "0.000,-7.000,-15.000,0.000:0.00",
             "G30": "30.000,-7.000,0.000,0.000"
@@ -97,25 +97,25 @@
       }
     },
     "desktop": {
-      "darwin-universal": {
-        "name": "gusender-desktop-darwin-universal-v0.8.0-beta9-9386c6f.zip",
-        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/gusender-desktop-darwin-universal-v0.8.0-beta9-9386c6f.zip",
-        "sha256": "f43209d099da2b433b19f939c76a775ac6a149f808e66e6afe9fa1ed2daa8a0f",
-        "size": 22873504,
-        "installMode": "manual-download"
-      },
       "linux-amd64": {
-        "name": "gusender-desktop-linux-amd64-v0.8.0-beta9-9386c6f.zip",
-        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/gusender-desktop-linux-amd64-v0.8.0-beta9-9386c6f.zip",
-        "sha256": "3dfd37643822ed99936eab5889673e3224bd536ad8c55e4aa62f598ce9c780bd",
-        "size": 11549351,
+        "name": "gusender-desktop-linux-amd64-v0.8.0-beta12-08ddb9e.zip",
+        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/gusender-desktop-linux-amd64-v0.8.0-beta12-08ddb9e.zip",
+        "sha256": "fa4adc1ecd042b274ebf72dac95676a2e4f890a3534b7a3d02dc03d804341fd8",
+        "size": 11998741,
         "installMode": "manual-download"
       },
       "windows-amd64": {
-        "name": "gusender-desktop-windows-amd64-v0.8.0-beta9-9386c6f.zip",
-        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/gusender-desktop-windows-amd64-v0.8.0-beta9-9386c6f.zip",
-        "sha256": "aa09866b3ad5b360a02c86de3d702026c4fc84f6b46bafdbcaa314aaf8fbff5c",
-        "size": 11923455,
+        "name": "gusender-desktop-windows-amd64-v0.8.0-beta12-08ddb9e.zip",
+        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/gusender-desktop-windows-amd64-v0.8.0-beta12-08ddb9e.zip",
+        "sha256": "3645cbec6301b3af002d16a5fc205fffdc1963225f629ba0cbfab1b610aa4105",
+        "size": 12382127,
+        "installMode": "manual-download"
+      },
+      "darwin-universal": {
+        "name": "gusender-desktop-darwin-universal-v0.8.0-beta12-08ddb9e.zip",
+        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/gusender-desktop-darwin-universal-v0.8.0-beta12-08ddb9e.zip",
+        "sha256": "6735276f61bc16ced310390da85feb69d4bb0393124b9543396afc42557ae454",
+        "size": 23153931,
         "installMode": "manual-download"
       }
     }
