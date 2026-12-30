@@ -1,27 +1,27 @@
 {
   "schema": 1,
   "channel": "d1s-installer-test",
-  "version": "0.8.0-beta13",
-  "releasedAt": "2026-12-29T23:46:12.322Z",
+  "version": "0.8.0-beta14",
+  "releasedAt": "2026-12-30T19:29:59.987Z",
   "releaseUrl": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test",
   "notesUrl": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test",
   "assets": {
     "sender": {
       "bundle": {
-        "name": "gusender-v0.8.0-beta13-56e9a23.js.gz",
-        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/gusender-v0.8.0-beta13-56e9a23.js.gz",
-        "sha256": "722e0450dc5a995f8639584082c43c3207d595bb875520b32350a3c38d985b5b",
-        "size": 754624,
+        "name": "gusender-v0.8.0-beta14-08cd34a.js.gz",
+        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/gusender-v0.8.0-beta14-08cd34a.js.gz",
+        "sha256": "72a360c62fcdc7cd4f305b7e81f4263df26c4e6fb109a8221099a0bba9e1fbf3",
+        "size": 754807,
         "target": {
           "endpoint": "/sdfiles",
           "path": "/",
-          "filename": "gusender-v0.8.0-beta13-56e9a23.js.gz"
+          "filename": "gusender-v0.8.0-beta14-08cd34a.js.gz"
         }
       },
       "esp3dLoader": {
-        "name": "esp3d-index-v0.8.0-beta13-56e9a23.html",
-        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/esp3d-index-v0.8.0-beta13-56e9a23.html",
-        "sha256": "a1a036efd5c901f57ce64483e22f6e8002ff2159eb1f9ff2f4cc680e4e00b81f",
+        "name": "esp3d-index-v0.8.0-beta14-08cd34a.html",
+        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/esp3d-index-v0.8.0-beta14-08cd34a.html",
+        "sha256": "1f4e7e9cc54cc5d9a1aa62151eb2ad0e5c76e0355ddc03bc464cb1e97939657a",
         "size": 8699,
         "target": {
           "endpoint": "/files",
@@ -30,10 +30,10 @@
         }
       },
       "flexihalLoader": {
-        "name": "grblhal-index-v0.8.0-beta13-56e9a23.html.gz",
-        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/grblhal-index-v0.8.0-beta13-56e9a23.html.gz",
-        "sha256": "a0e20465162d3172db6928969628c6762e8a16eabcb7018f158ddaafd7113c51",
-        "size": 3173,
+        "name": "grblhal-index-v0.8.0-beta14-08cd34a.html.gz",
+        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/grblhal-index-v0.8.0-beta14-08cd34a.html.gz",
+        "sha256": "c99334b9d2fcee0611358a4a249f59687656933e6444cd578fc336781c4a86bd",
+        "size": 3172,
         "target": {
           "endpoint": "/sdfiles",
           "path": "/www",
@@ -43,16 +43,16 @@
     },
     "downloads": {
       "grblhalZip": {
-        "name": "grblhal-generic-0.8.0-beta13-56e9a23.zip",
-        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/grblhal-generic-0.8.0-beta13-56e9a23.zip",
-        "sha256": "1e47649090e702e17e8ea58cfd404a6775b815cc72fb59ad15eed9be2c7ceaef",
-        "size": 759475
+        "name": "grblhal-generic-0.8.0-beta14-08cd34a.zip",
+        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/grblhal-generic-0.8.0-beta14-08cd34a.zip",
+        "sha256": "96a4d220734f4ec775faa1c4e0e49af876aec81cfdce6d8f2a88c5f28d6e3b00",
+        "size": 759656
       },
       "esp3dZip": {
-        "name": "esp3d-d1s-0.8.0-beta13-56e9a23.zip",
-        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/esp3d-d1s-0.8.0-beta13-56e9a23.zip",
-        "sha256": "be27242a76c77a06e478478ad23a5190599f29652527f05d96a0cfe3efd27bab",
-        "size": 759724
+        "name": "esp3d-d1s-0.8.0-beta14-08cd34a.zip",
+        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/esp3d-d1s-0.8.0-beta14-08cd34a.zip",
+        "sha256": "599370fb1d8995a96fbf36ab057fce59b08712e6067e119648cbe09fad0fa96b",
+        "size": 759906
       }
     },
     "d1s": {
@@ -63,10 +63,10 @@
         "size": 1428576
       },
       "grblhalFirmware": {
-        "name": "grblhal-himill-d1s-plugin-v0.20-20261229.bin",
-        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/grblhal-himill-d1s-plugin-v0.20-20261229.bin",
-        "sha256": "d353a82d7c5d86c2b8e7cc34314f09081d19c320dbf2ac3a062c77f4d1d793ab",
-        "size": 221936
+        "name": "grblhal-himill-d1s-plugin-v0.21-20261230.bin",
+        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/grblhal-himill-d1s-plugin-v0.21-20261230.bin",
+        "sha256": "e4abf235b326a4772e523342a27bcd4f6af50f2f9a5de57ca5794434de0d3d50",
+        "size": 222176
       },
       "defaults": {
         "name": "d1s-default-settings-20261229.json",
@@ -80,7 +80,7 @@
             "HIMILL_D1S"
           ],
           "pluginName": "HIMILL_D1S",
-          "pluginMinVersion": "0.20"
+          "pluginMinVersion": "0.21"
         },
         "esp3d": {
           "hostnameContains": "HiMill-D1",
