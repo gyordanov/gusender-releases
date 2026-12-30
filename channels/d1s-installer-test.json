@@ -1,27 +1,27 @@
 {
   "schema": 1,
   "channel": "d1s-installer-test",
-  "version": "0.8.0-beta14",
-  "releasedAt": "2026-12-30T19:29:59.987Z",
+  "version": "0.8.0-beta15",
+  "releasedAt": "2026-12-30T21:39:17.345Z",
   "releaseUrl": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test",
   "notesUrl": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test",
   "assets": {
     "sender": {
       "bundle": {
-        "name": "gusender-v0.8.0-beta14-08cd34a.js.gz",
-        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/gusender-v0.8.0-beta14-08cd34a.js.gz",
-        "sha256": "72a360c62fcdc7cd4f305b7e81f4263df26c4e6fb109a8221099a0bba9e1fbf3",
-        "size": 754807,
+        "name": "gusender-v0.8.0-beta15-6abd772.js.gz",
+        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/gusender-v0.8.0-beta15-6abd772.js.gz",
+        "sha256": "137055484775db768dc9f203ba1ee984ddbd63ba062115b07f247730ef49dfa2",
+        "size": 756030,
         "target": {
           "endpoint": "/sdfiles",
           "path": "/",
-          "filename": "gusender-v0.8.0-beta14-08cd34a.js.gz"
+          "filename": "gusender-v0.8.0-beta15-6abd772.js.gz"
         }
       },
       "esp3dLoader": {
-        "name": "esp3d-index-v0.8.0-beta14-08cd34a.html",
-        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/esp3d-index-v0.8.0-beta14-08cd34a.html",
-        "sha256": "1f4e7e9cc54cc5d9a1aa62151eb2ad0e5c76e0355ddc03bc464cb1e97939657a",
+        "name": "esp3d-index-v0.8.0-beta15-6abd772.html",
+        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/esp3d-index-v0.8.0-beta15-6abd772.html",
+        "sha256": "10fa7d670b57f72e7eae5793b3a801d27ada4ac4c96c5bc5c98764d19b3d670b",
         "size": 8699,
         "target": {
           "endpoint": "/files",
@@ -30,9 +30,9 @@
         }
       },
       "flexihalLoader": {
-        "name": "grblhal-index-v0.8.0-beta14-08cd34a.html.gz",
-        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/grblhal-index-v0.8.0-beta14-08cd34a.html.gz",
-        "sha256": "c99334b9d2fcee0611358a4a249f59687656933e6444cd578fc336781c4a86bd",
+        "name": "grblhal-index-v0.8.0-beta15-6abd772.html.gz",
+        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/grblhal-index-v0.8.0-beta15-6abd772.html.gz",
+        "sha256": "a653d30fbbcddef724d0594b53b8ae44e22826458984f0df8902375c635f4516",
         "size": 3172,
         "target": {
           "endpoint": "/sdfiles",
@@ -43,16 +43,16 @@
     },
     "downloads": {
       "grblhalZip": {
-        "name": "grblhal-generic-0.8.0-beta14-08cd34a.zip",
-        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/grblhal-generic-0.8.0-beta14-08cd34a.zip",
-        "sha256": "96a4d220734f4ec775faa1c4e0e49af876aec81cfdce6d8f2a88c5f28d6e3b00",
-        "size": 759656
+        "name": "grblhal-generic-0.8.0-beta15-6abd772.zip",
+        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/grblhal-generic-0.8.0-beta15-6abd772.zip",
+        "sha256": "5fc5145d2e141c3667ed1f70ff5794ae15335f1ac842c62113a9f031ec7ec6cb",
+        "size": 760884
       },
       "esp3dZip": {
-        "name": "esp3d-d1s-0.8.0-beta14-08cd34a.zip",
-        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/esp3d-d1s-0.8.0-beta14-08cd34a.zip",
-        "sha256": "599370fb1d8995a96fbf36ab057fce59b08712e6067e119648cbe09fad0fa96b",
-        "size": 759906
+        "name": "esp3d-d1s-0.8.0-beta15-6abd772.zip",
+        "url": "https://raw.githubusercontent.com/gyordanov/gusender-releases/main/assets/d1s-installer-test/esp3d-d1s-0.8.0-beta15-6abd772.zip",
+        "sha256": "90234db35af777ee5837ecc766f6c96150b18868072fe85fcb70577c73060d1b",
+        "size": 761135
       }
     },
     "d1s": {
